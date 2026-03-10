@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# AI Models (too large for git, download separately)
+models/
+csm-streaming/
+csm-streaming-tf/
+csm_elise_lora/
+silero_vad.jit
+
+# Data and output
+companion.db
+embeddings_cache/
+output/
+responses/
+elise_processed/
+
+# Audio files
+*.wav
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
